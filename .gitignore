@@ -12,3 +12,6 @@
 **/target
 **/build
 application-private*.yml
+
+# private names for scripts/check_portability.py
+.skill-lint-private-terms
